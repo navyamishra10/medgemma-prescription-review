@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Data & model artifacts
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.jsonl
+
+# Real prescription data — never commit
+fixtures/real/
+fixtures/private/
+
+# Local model files
+models/
+*.bin
+*.safetensors
+
+# Env / secrets
+.env
+*.env
+secrets.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

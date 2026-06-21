@@ -1,0 +1,30 @@
+Extract prescription fields from the source below. Return JSON only, no explanation.
+
+Source:
+---
+$source_text
+---
+
+JSON structure:
+{
+"hospital_name": null,
+"hospital_address": null,
+"patient_name": null,
+"patient_age": null,
+"prescriber_name": null,
+"prescription_date": null,
+"medications": [
+    {
+    "medication_name": null,
+    "dosage": null,
+    "unit": null,
+    "frequency": null,
+    "route": null,
+    "duration": null,
+    "special_instructions": null,
+    "uncertainty_notes": null
+    }
+]
+}
+
+Use null for missing fields. One medication object per drug. Output JSON only.

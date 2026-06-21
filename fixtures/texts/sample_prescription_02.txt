@@ -1,0 +1,28 @@
+Riverside Medical Clinic
+88 Oak Avenue, Suite 4, Denver, CO 80203
+Tel: (303) 555-0147  Fax: (303) 555-0148
+------------------------------------------------
+
+Pt: R. Patel  DOB: 11/02/1985
+Rx Date: 03/20/2024
+Dr: B. Nguyen MD  NPI: 1234567890
+
+Rx:
+1. Metformin HCl 500mg
+   Sig: 1 tab PO BID w/ meals
+   Disp: #60
+   Refills: 2
+
+2. Lisinopril 10mg
+   Sig: 1 tab PO QD AM
+   Disp: #30
+   Refills: 3
+
+3. Atorvastatin 20mg
+   Sig: 1 tab PO QHS
+   Disp: #30
+   Refills: 3
+
+------------------------------------------------
+Substitution permitted.
+/s/ B. Nguyen MD

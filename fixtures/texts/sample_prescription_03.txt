@@ -1,0 +1,24 @@
+St. Luke's Family Practice
+45 Maple Road, Austin, TX 78701
+Tel: (512) 555-0283
+------------------------------------------------
+
+Patient : Mary Wilson
+DOB     : 14 Jul 1990
+Date    : 18 March 2024
+Dr      : C. Wilson MD
+
+Medications:
+1. Azithromycin 250 mg
+   Sig: One tab by mouth daily x 5 days
+   Disp: #5
+   Refills: 0
+   Note: Patient allergic to Penicillin - confirm before dispensing
+
+2. Cetirizine 10 mg
+   Sig: One tab by mouth daily as needed
+   Disp: #30
+   Refills: 1
+
+------------------------------------------------
+Signature: Dr. C. Wilson

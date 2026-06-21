@@ -1,0 +1,28 @@
+City General Hospital
+12 Elm Street, Springfield, IL 62701
+Tel: (217) 555-0192
+------------------------------------------------
+
+PRESCRIPTION
+
+Patient    : Jane Doe
+Date       : 2024-03-15
+Prescriber : Dr. Alan Smith, MD   Lic# MD-204811
+
+Medications:
+1. Amoxicillin
+   Dosage    : 500 mg
+   Frequency : Three times daily
+   Route     : Oral
+   Duration  : 7 days
+   Instructions: Take with food. Complete the full course.
+
+2. Ibuprofen
+   Dosage    : 400 mg
+   Frequency : Every 6 hours as needed
+   Route     : Oral
+   Duration  : 5 days
+   Instructions: Do not exceed 4 doses in 24 hours.
+
+------------------------------------------------
+Signature: Dr. Alan Smith
